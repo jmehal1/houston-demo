@@ -1,0 +1,8 @@
+container_id,terminal,steamship_line,customer_name,lfd_date,gate_status,daily_demurrage_rate,days_to_lfd,projected_48h_exposure,alert_tier
+ZIMU8273645,Bayport,ZIM,La Porte Freight Group,2026-12-03,Pulled - Chassis Open,325.0,-2,650.0,CRITICAL (Red)
+HLXU9023841,Barbours Cut,Hapag-Lloyd,Beltway Packaging Co,2026-12-04,In Yard - Overdue,295.0,-1,295.0,CRITICAL (Red)
+MAEU4910283,Barbours Cut,Maersk,Katy Industrial Supply,2026-12-05,Customs Hold,310.0,0,310.0,CRITICAL (Red)
+OOCU3829104,Barbours Cut,OOCL,Gulf Coast Polymers,2026-12-06,Needs Appointment,280.0,1,280.0,CRITICAL (Red)
+MSCU8492014,Bayport,MSC,Gulf Coast Polymers,2026-12-06,Needs Appointment,275.0,1,275.0,CRITICAL (Red)
+CMAU7382910,Bayport,CMA CGM,Pasadena Cold Storage,2026-12-07,Cleared - Ready,260.0,2,260.0,WARNING (Amber)
+MSCU5519204,Bayport,MSC,Deer Park Logistics,2026-12-08,Cleared - Ready,275.0,3,0.0,ON TRACK (Green)
